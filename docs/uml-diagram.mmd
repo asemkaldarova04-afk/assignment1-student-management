@@ -1,0 +1,49 @@
+classDiagram
+    direction LR
+
+    class Student {
+        -String name
+        -String id
+        -String major
+        -double gpa
+        -int credits
+        +Student(String name, String id, String major)
+        +getName() String
+        +setName(String name) void
+        +getId() String
+        +setId(String id) void
+        +getMajor() String
+        +setMajor(String major) void
+        +getGpa() double
+        +setGpa(double gpa) void
+        +getCredits() int
+        +setCredits(int credits) void
+        +addCredits(int c) void
+        +updateGPA(double newGPA) void
+        +isHonors() boolean
+        +toString() String
+    }
+
+    class Course {
+        -String courseName
+        -String instructor
+        -Student[] students
+        +Course(String courseName, String instructor, int size)
+        +getCourseName() String
+        +getInstructor() String
+        +addStudent(Student s, int index) void
+        +courseAverageGPA() double
+        +highestCreditStudent() Student
+        +toString() String
+    }
+
+    class Main {
+        +main(String[] args)$ void
+        +getTopStudent(Student[] arr)$ Student
+        +countHonors(Student[] arr)$ int
+        +totalCredits(Student[] arr)$ int
+    }
+
+    Course o-- Student : students[] (0..*)
+    Main ..> Course : creates and uses
+    Main ..> Student : creates and uses
