@@ -83,7 +83,7 @@ If a change is rejected, the object keeps its old value.
 
 ## C. Instructions to Compile and Run
 
-You need a Java Development Kit (JDK), version 8 or newer. The code was tested with JDK 21.
+We need a Java Development Kit (JDK), version 8 or newer. The code was tested with JDK 21.
 
 From the `src` folder:
 
