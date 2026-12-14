@@ -118,6 +118,6 @@ The screenshots show the output of one run of `java Main`, split into four parts
 
 ## E. Reflection
 
-In this assignment, I practiced building classes, working with arrays of objects, and keeping fields private. At first, I didn't pay much attention to validation and just wrote basic getters and setters, so it was easy to pass bad data like negative credits or an out-of-range GPA. Moving those checks into the methods and handling null elements in Course helped prevent crashes and made the classes safer to use.
+In this assignment, I practiced building classes, working with arrays of objects, and keeping fields private. While writing the basic getters and setters, I had to make sure invalid inputs like negative credits or an out-of-range GPA were caught. Putting validation checks inside the methods and handling null elements in Course helped prevent errors and made the classes safer to use.
 
-One tricky part for me was working with Student[] when some seats were null, because forgetting a null check immediately caused errors when calculating averages or searching for the highest credits. Encapsulation made things cleaner since Course and Main rely on Student methods instead of touching fields directly, and splitting the code into Student, Course, and Main made testing each part much easier.
+Working with Student[] when some spots were null required care, because missing a null check could cause errors when calculating averages or searching for the highest credits. Encapsulation kept the code cleaner since Course and Main use Student methods instead of accessing fields directly. Since there are no unit tests in the project, I checked each class by running Main and reviewing the printed output.
